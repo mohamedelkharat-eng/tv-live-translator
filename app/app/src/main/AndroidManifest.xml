@@ -11,7 +11,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="مترجم هالك الفوري"
+        android:label="Hulk Live Translator"
         android:theme="@style/Theme.AppCompat.NoActionBar">
 
         <activity
@@ -30,3 +30,4 @@
             android:exported="false" />
     </application>
 </manifest>
+
